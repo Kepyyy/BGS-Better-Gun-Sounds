@@ -21,8 +21,8 @@ To remove the mod, delete them.
 ## Use
 
 - **End** key: switch between the mod's gunshots and the game's.
-- With VISE (made with 0.9.10), the settings can be changed in game: **Pause Menu > VISE Plugins > BGS - Better Gun Sounds**. Changes are saved in the `.ini`, and your comments stay.
-- You can also edit the `.ini` yourself. Saved changes apply in game within a second.
+- With VISE (made with 0.9.10), the settings can be changed in game: **Pause Menu > VISE Plugins > BGS - Better Gun Sounds**. Changes are saved in the `.ini`.
+- You can also edit the `.ini` yourself. Saved changes is hot reloaded.
 - To replace a sound, put your own 16-bit WAV file in the `sounds` folder under the same name, then restart the game. `levels.txt` holds the volume of each shot.
 - To get a log, create an empty file named `BGS - Better Gun Sounds.log` next to the `.asi`.
 
